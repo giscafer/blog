@@ -19,6 +19,20 @@ if (!GH_USER || !GH_PROJECT_NAME) {
 // get blog list
 const issueInstance = gh.getIssues(GH_USER, GH_PROJECT_NAME)
 
+function sanitizeMdxBody(body = '') {
+  return (
+    body
+      // HTML 注释在 MDX 中不合法
+      .replace(/<!--[\s\S]*?-->/g, '')
+      // 去掉 Cursor Agent 自动附加在 PR 正文底部的链接块
+      .replace(/<div>\s*<a href="https:\/\/cursor\.com\/[\s\S]*?<\/div>/g, '')
+      .replace(/<br\s*\/?>/gi, '\n')
+      // MDX 按 JSX 解析，空元素必须自闭合
+      .replace(/<(img|source|hr|input|meta|link)\b([^>]*?)(?:\s*\/)?>/gi, '<$1$2 />')
+      .replace(/\bsrcset=/gi, 'srcSet=')
+  )
+}
+
 function generateMdx(issue) {
   const { title, labels, created_at, body, html_url } = issue
   // todo: summary
@@ -29,7 +43,7 @@ function generateMdx(issue) {
   tags: ${JSON.stringify(labels.map(item => item.name))}
 ---
 
-${body.replace(/<br \/>/g, '\n')}
+${sanitizeMdxBody(body)}
 
 ---
 本人自动发布于：[${html_url}](${html_url})
