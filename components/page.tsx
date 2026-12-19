@@ -22,7 +22,6 @@ const footerLinks = [
   { name: '知乎', url: 'https://www.zhihu.com/people/giscafer', target: '_blank' },
   { name: '关于', url: '/about' },
   { name: '公众号', url: 'https://giscafer.com/qrcode_for_giscafer.jpg', target: '_blank' },
-  { name: 'RSS', url: '/feed.xml', target: '_blank' },
 ]
 
 const Page = ({ children }: PageProps): JSX.Element => (
