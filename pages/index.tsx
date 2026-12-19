@@ -60,7 +60,18 @@ export async function getStaticProps() {
 
 const headerTitle = '你好，我叫 Nicky ！'
 
-const headerDescription = '本站内容使用 Next.js + Github Issues 自动化发布'
+const headerDescription = (
+  <>
+    本站内容使用 Next.js + Github Issues 自动化发布，也欢迎逛逛{' '}
+    <a href="http://builder.giscafer.com/" target="_blank" rel="noopener noreferrer">
+      全栈Builder
+    </a>{' '}
+    和{' '}
+    <a href="http://study.giscafer.com" target="_blank" rel="noopener noreferrer">
+      见微学堂
+    </a>
+  </>
+)
 
 const Home = (): JSX.Element => (
   <Page>
