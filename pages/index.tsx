@@ -21,8 +21,7 @@ const projects: any[] = [
   {
     title: 'Atelier AI',
     description: '智能服饰共创平台，多 Agent 协同将设计灵感到成衣对齐压缩到小时级',
-    linkText: '在线体验',
-    link: 'atelier.leekhub.com',
+    github: 'github.com/giscafer/AtelierAI',
     image: atelierImg,
   },
   {

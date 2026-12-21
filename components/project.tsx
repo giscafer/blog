@@ -41,7 +41,7 @@ const Project = ({ title, description, link, image, linkText, small, priority, g
         )}
         {github && (
           <>
-            <span className={styles.dividerDot}>·</span>
+            {link && <span className={styles.dividerDot}>·</span>}
             <a href={`https://${github}`} className={styles.link} target="_blank" rel="noreferrer">
               源码
               <GitHub />
