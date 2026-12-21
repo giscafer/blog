@@ -8,8 +8,16 @@ import roothubImg from 'public/projects/roothub.png'
 import leekFundImg from 'public/projects/leekfund.png'
 import cleanAiImg from 'public/projects/cleanai.png'
 import atelierImg from 'public/projects/atelier.png'
+import veyraImg from 'public/projects/veyra.png'
 
 const projects: any[] = [
+  {
+    title: 'Veyra',
+    description: '为 iPhone 打造的个人健康解读 App，用个人基线读懂睡眠、恢复与日常感受',
+    linkText: '网址',
+    link: 'veyra.leekhub.com',
+    image: veyraImg,
+  },
   {
     title: 'Atelier AI',
     description: '智能服饰共创平台，多 Agent 协同将设计灵感到成衣对齐压缩到小时级',
