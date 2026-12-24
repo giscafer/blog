@@ -3,7 +3,7 @@ import { DefaultSeo } from 'next-seo'
 const config = {
   title: 'Nicky Lao - Frontend Developer & Designer',
   description:
-    '自驱型前端工程师，9年多大型复杂产品开发经验，4年前端团队管理经验，熟悉跨端APP 如 Ionic、React Native开发，熟悉 微前端、DevOps 等，具备全栈开发能力。',
+    '全栈开发，Builder，12年+大型复杂产品开发经验，5年大前端团队管理经验。熟悉React/Vue/Angular/小程序等前端框架，跨端APP Native、Electron、Ionic开发，熟悉Python/Node.js后端语言、DevOps等。目前从事全栈开发& Agent 开发，探索AI、本体赋能开发和业务。',
   openGraph: {
     type: 'website',
     locale: 'zh_CN',
