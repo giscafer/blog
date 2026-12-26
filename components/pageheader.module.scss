@@ -38,6 +38,14 @@
   }
 
   a {
+    color: var(--brand);
     text-decoration: underline;
+    text-underline-offset: 2px;
+    transition: color 200ms ease-out;
+
+    &:hover,
+    &:focus {
+      color: var(--brandActive);
+    }
   }
 }

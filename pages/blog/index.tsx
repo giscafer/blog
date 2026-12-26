@@ -35,6 +35,15 @@ const Blog = ({ posts, tagList }: BlogProps): JSX.Element => {
   )
   const seoTitle = 'Blog | Nicky Lao'
   const seoDesc = '关于大前端的技术文章，包含且不限于 React、Angular、React Native 等。'
+  const headerDescription = (
+    <>
+      {seoDesc}也推荐{' '}
+      <a href="http://study.giscafer.com" target="_blank" rel="noopener noreferrer">
+        见微学堂
+      </a>
+      ——AI 时代全新的博客站点，欢迎逛逛！
+    </>
+  )
   const filteredPosts = posts
     .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime())
     .filter(({ title, summary, tags }) => {
@@ -80,7 +89,7 @@ const Blog = ({ posts, tagList }: BlogProps): JSX.Element => {
           cardType: 'summary_large_image',
         }}
       />
-      <PageHeader title="Blog" description={seoDesc}>
+      <PageHeader title="Blog" description={headerDescription}>
         <Section>
           <div className={styles.inputWrapper}>
             <Input className={styles.input} value={currentSearch} onChange={handleInputChange} placeholder="搜索文章…" type="search" />
